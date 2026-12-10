@@ -6,6 +6,7 @@
    action: create
    ami_id: ami-0055977a6e828a4f4
    domain_name: devopsvanitha.store
+   - main.yaml
   tasks:
   - name: create instance
     amazon.aws.ec2_instance: 
