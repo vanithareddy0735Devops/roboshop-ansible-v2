@@ -6,8 +6,6 @@
    action: create
    ami_id: ami-0055977a6e828a4f4
    domain_name: devopsvanitha.store
-   ansible_user: ec2-user
-   ansible_password: DevOps321 
   tasks:
   - name: create instance
     amazon.aws.ec2_instance: 
